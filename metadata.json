@@ -1,0 +1,6 @@
+{
+  "name": "Poshan AI",
+  "description": "AI-powered consumer calorie, nutrition, and health tracking app with computer vision, barcode scanning, voice logging, and personalized coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
